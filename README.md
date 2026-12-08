@@ -76,6 +76,8 @@
 - [Ledger](https://www.ledger.com/) – Hardware wallet for secure key storage.
 - [ENS](https://ens.domains/) – Decentralized naming system on Ethereum.
 - [Ceramic](https://ceramic.network/) – Decentralized identity and data network.
+- **[IMBA Wallet](https://imbawallet.com/)** - Multi-chain crypto spending platform (USDT, TON, BTC) with virtual Visa/Mastercard cards (Apple Pay & Google Pay), 150+ country travel eSIMs, 20,000+ digital gift cards, Telegram Mini App, and MIT Ed25519 Agent API/MCP.
+
 
 ## Storage & Decentralized Data
 
