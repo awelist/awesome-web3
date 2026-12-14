@@ -107,6 +107,7 @@
 - [Etherscan](https://etherscan.io/) – Blockchain explorer for Ethereum.
 - [Nansen](https://www.nansen.ai/) – Wallet and on-chain analytics platform.
 - [Covalent](https://www.covalenthq.com/) – Unified API for blockchain data.
+- [AutoCat](https://autocatsol.com/) – Free browser toolkit that reads public Solana data: token scans with pool depth and slippage, a contract risk score, bundler and sniper wallet views, and LP burn checks, with no wallet connection and no sign up.
 
 ## Governance, DAOs & Coordination
 
