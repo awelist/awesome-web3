@@ -107,6 +107,7 @@
 - [Etherscan](https://etherscan.io/) – Blockchain explorer for Ethereum.
 - [Nansen](https://www.nansen.ai/) – Wallet and on-chain analytics platform.
 - [Covalent](https://www.covalenthq.com/) – Unified API for blockchain data.
+- [HyperPodium](https://hyperpodium.xyz/) – Analytics for Hyperliquid traders and bots, ranked on risk.
 
 ## Governance, DAOs & Coordination
 
