@@ -107,6 +107,7 @@
 - [Etherscan](https://etherscan.io/) – Blockchain explorer for Ethereum.
 - [Nansen](https://www.nansen.ai/) – Wallet and on-chain analytics platform.
 - [Covalent](https://www.covalenthq.com/) – Unified API for blockchain data.
+- [Mooncatcher Wire](https://www.mooncatcherwire.com/) – Free live crypto news wire ranked by market impact, with search, topic pages, daily AI digest, trading Signals, and a no-key MCP server.
 
 ## Governance, DAOs & Coordination
 
