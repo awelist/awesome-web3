@@ -1,32 +1,33 @@
-# Awesome Web3 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Web3
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Foundations & Concepts](#foundations-concepts)
+- [Blockchains & Execution Layers](#blockchains-execution-layers)
+- [Layer 2 & Scaling](#layer-2-scaling)
+- [Smart Contract Development](#smart-contract-development)
+- [Frontend & dApp Frameworks](#frontend-dapp-frameworks)
+- [Wallets & Identity](#wallets-identity)
+- [Storage & Decentralized Data](#storage-decentralized-data)
+- [Interoperability & Messaging](#interoperability-messaging)
+- [Oracles & External Data](#oracles-external-data)
+- [Indexing, Analytics & Search](#indexing-analytics-search)
+- [Governance, DAOs & Coordination](#governance-daos-coordination)
+- [Security, Privacy & Compliance](#security-privacy-compliance)
+- [Infrastructure & Node Providers](#infrastructure-node-providers)
+- [Learning Resources](#learning-resources)
+  - [Tutorials](#tutorials)
+  - [Guides](#guides)
+  - [Courses](#courses)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of platforms, protocols, tools, frameworks, and learning resources for **Web3**, covering decentralized applications, blockchain infrastructure, identity, storage, governance, and the decentralized web.
-
-## Contents
-
-- [Foundations & Concepts](#foundations--concepts)
-- [Blockchains & Execution Layers](#blockchains--execution-layers)
-- [Layer 2 & Scaling](#layer-2--scaling)
-- [Smart Contract Development](#smart-contract-development)
-- [Frontend & dApp Frameworks](#frontend--dapp-frameworks)
-- [Wallets & Identity](#wallets--identity)
-- [Storage & Decentralized Data](#storage--decentralized-data)
-- [Interoperability & Messaging](#interoperability--messaging)
-- [Oracles & External Data](#oracles--external-data)
-- [Indexing, Analytics & Search](#indexing-analytics--search)
-- [Governance, DAOs & Coordination](#governance-daos--coordination)
-- [Security, Privacy & Compliance](#security-privacy--compliance)
-- [Infrastructure & Node Providers](#infrastructure--node-providers)
-- [Learning Resources](#learning-resources)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Foundations & Concepts
 
@@ -135,16 +136,19 @@
 ## Learning Resources
 
 ### Tutorials
+
 - [Ethereum Developer Docs](https://ethereum.org/en/developers/docs/) – Official documentation for Ethereum development.
 - [Web3 University](https://www.web3.university/) – Educational content for Web3 developers.
 - [Buildspace](https://buildspace.so/) – Project-based Web3 learning platform.
 
 ### Guides
+
 - [Web3 Architecture](https://ethereum.org/en/web3/) – Overview of decentralized application architecture.
 - [Smart Contract Best Practices](https://consensys.github.io/smart-contract-best-practices/) – Security and design guidance.
 - [dApp Development Guide](https://ethereum.org/en/developers/docs/dapps/) – Building decentralized applications.
 
 ### Courses
+
 - *Web3 Fundamentals* – Core concepts of decentralized systems.
 - *Ethereum & Smart Contracts* – Hands-on smart contract development.
 - *Decentralized Infrastructure* – Nodes, indexing, and scaling.
@@ -165,4 +169,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
